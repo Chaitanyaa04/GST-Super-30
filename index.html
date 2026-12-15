@@ -4740,7 +4740,7 @@
           document.querySelector('.rate-mastered').click();
         }
       });
-
+if (navigator.storage && navigator.storage.persist) navigator.storage.persist();
       // Initial Boot
       updateNotebookBadge();
       renderSidebar();
